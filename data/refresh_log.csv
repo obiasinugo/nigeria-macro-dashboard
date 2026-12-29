@@ -302,3 +302,12 @@ run_utc,dataset,status,rows,latest_observation,detail
 2026-12-29T00:50:02Z,oil_production,ok,202,2026-10-01,no new data at source
 2026-12-29T00:50:02Z,prices,ok,203,2026-08-01,no new data at source
 2026-12-29T00:50:02Z,gdp,ok,22,2025-01-01,no new data at source
+2026-12-29T22:32:32Z,fx,ok,4166,2026-12-29,new data
+2026-12-29T22:32:32Z,inflation,ok,203,2026-11-01,no new data at source
+2026-12-29T22:32:32Z,rates,ok,203,2026-11-01,no new data at source
+2026-12-29T22:32:32Z,us_rates,ok,204,2026-12-01,new data
+2026-12-29T22:32:32Z,reserves,ok,4166,2026-12-24,new data
+2026-12-29T22:32:32Z,oil_price,ok,3987,2026-12-11,no new data at source
+2026-12-29T22:32:32Z,oil_production,ok,202,2026-10-01,no new data at source
+2026-12-29T22:32:32Z,prices,ok,203,2026-08-01,no new data at source
+2026-12-29T22:32:32Z,gdp,ok,22,2025-01-01,no new data at source
